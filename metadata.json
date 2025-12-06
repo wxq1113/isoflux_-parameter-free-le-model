@@ -1,0 +1,5 @@
+{
+  "name": "IsoFlux: Parameter-free LE Model",
+  "description": "A scientific tool to model Isothermal Latent Heat Flux (LE_iso) using thermodynamic mixing principles and visualizing the T-e phase space.",
+  "requestFramePermissions": []
+}
